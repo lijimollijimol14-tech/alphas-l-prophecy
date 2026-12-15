@@ -1,2 +1,2 @@
-# alphas-l-prophecy
+# alpha-l-prophecy
 prophecy
