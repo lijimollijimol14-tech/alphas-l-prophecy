@@ -1,2 +1,2 @@
-# alpha-l-prophecy
+# alpha-l-stanly
 prophecy
